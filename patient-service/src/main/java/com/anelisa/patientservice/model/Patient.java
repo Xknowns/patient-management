@@ -14,10 +14,11 @@ import java.util.UUID;
 @Entity
 public class Patient {
 
-    //since we're going to store a patient entity in the database
-    //each of the properties of a patient
-    //are going to corresponds to a column in the Patient Table
-    //WE'RE GOING TO HAVE A PATIENT TABLE IN THE DATABASE THAT CORRESPONDS TO THIS PATIENT OBJECT
+    /*since we're going to store a patient entity in the database
+    *each of the properties of a patient
+    *are going to corresponds to a column in the Patient Table
+    *WE'RE GOING TO HAVE A PATIENT TABLE IN THE DATABASE THAT CORRESPONDS TO THIS PATIENT OBJECT
+    */
     @Id
     @GeneratedValue(strategy = GenerationType.AUTO)
     private UUID id;

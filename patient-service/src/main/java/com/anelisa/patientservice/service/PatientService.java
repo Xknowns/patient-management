@@ -1,5 +1,6 @@
 package com.anelisa.patientservice.service;
 
+import com.anelisa.patientservice.dto.PatientRequestDTO;
 import com.anelisa.patientservice.dto.PatientResponseDTO;
 import com.anelisa.patientservice.mapper.PatientMapper;
 import com.anelisa.patientservice.model.Patient;
@@ -46,5 +47,8 @@ public class PatientService {
         //returns a dto
         return patients.stream()
                 .map(PatientMapper::toDTO).toList();
+
     }
+
+    
 }
